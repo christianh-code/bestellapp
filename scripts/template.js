@@ -26,7 +26,22 @@ function getMealTemplate(meal, image, index) {
             </div>
             <div class="meal-actions">
                 <p>${meal.price.toFixed(2).replace(".", ",")} €</p>
-                <button type="button" onclick="addToBasket('${meal.category}', ${index})">Add to basket</button>
+                <button type="button" onclick="addToBasket('${meal.category}', ${index})">${getMealButtonText(meal)}</button>
             </div>
         </article>`;
+}
+
+function getMealButtonText(meal) {
+    if (meal.amount > 0) {
+        return "Added 1";
+    }
+    return "Add to basket";
+}
+
+function getBasketMealTemplate(meal) {
+    return `
+        <div class="basket-item">
+            <h3>${meal.amount} x ${meal.name}</h3>
+            <p>${(meal.price * meal.amount).toFixed(2).replace(".", ",")} €</p>
+        </div>`;
 }
