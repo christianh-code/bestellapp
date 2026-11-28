@@ -1,1 +1,12 @@
-/* Hier binden wir die lokal gespeicherten Schriftarten ein. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+body,
+button {
+    font-family: "Palanquin";
+}

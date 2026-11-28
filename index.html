@@ -14,76 +14,133 @@
     <script src="./scripts/template.js" defer></script>
     <script src="./script.js" defer></script>
   </head>
-  <header class="mainHeader">
-    <div class="headerContent">
-      <img
-        class="headerLogo"
-        src="./assets/icons/logo.svg"
-        alt="BestellApp logo"
-      />
 
-      <img class="menuIcon" src="./assets/icons/menu.svg" alt="menu-icon" />
-    </div>
-  </header>
-<body>
-  <main>
-    <div class="hero">
-      <img
-        class="hero-image"
-        src="./assets/img/hero-pic.jpg"
-        alt="Selection of burgers, pizza and salad"
-      />
-    </div>
+  <body>
+    <header class="mainHeader">
+      <div class="headerContent">
+        <img
+          class="headerLogo"
+          src="./assets/icons/logo.svg"
+          alt="BestellApp logo"
+        />
+        <img
+          class="menuIcon"
+          src="./assets/icons/menu.svg"
+          alt="Menu"
+        />
+      </div>
+    </header>
 
-    <div class="restaurant-info">
-      <img
-        class="restaurant-logo"
-        src="./assets/img/burger-header-logo.svg"
-        alt="BurgerHouse logo"
-      />
+    <main>
+      <div class="hero">
+        <img
+          class="hero-image"
+          src="./assets/img/hero-pic.jpg"
+          alt="Selection of burgers, pizza and salad"
+        />
+      </div>
 
-      <div class="restaurant-heading">
-        <h1 class="restaurant-name"><span>Burger</span>House</h1>
+      <div class="restaurant-info">
+        <img
+          class="restaurant-logo"
+          src="./assets/img/burger-header-logo.svg"
+          alt="BurgerHouse logo"
+        />
 
-        <div class="restaurant-rating">
-          <img class="rating-star" src="./assets/icons/star.svg" alt="Star" />
+        <div class="restaurant-heading">
+          <h1 class="restaurant-name"><span>Burger</span>House</h1>
 
-          <span class="rating-value">4,1</span>
-          <span class="rating-count">(317)</span>
+          <div class="restaurant-rating">
+            <img
+              class="rating-star"
+              src="./assets/icons/star.svg"
+              alt="Star"
+            />
+            <span class="rating-value">4,1</span>
+            <span class="rating-count">(317)</span>
+          </div>
+        </div>
+
+        <p class="restaurant-slogan">
+          The best of Burgers, Pizza, and Greens, all in one great place.
+        </p>
+      </div>
+
+      <div class="order-section">
+        <div class="burger-banner">
+          <div class="burger-banner-content">
+            <img
+              class="burger-icon"
+              src="./assets/icons/burger-icon.png"
+              alt="Burger"
+            />
+            <h2 class="burger-title">Burger &amp; Sandwiches</h2>
+          </div>
+        </div>
+
+        <div id="burgerList" class="burger-list"></div>
+
+        <div class="pizza-banner">
+          <div class="pizza-banner-content">
+            <img
+              class="pizza-icon"
+              src="./assets/icons/pizza-icon.png"
+              alt="Pizza"
+            />
+            <h2 class="pizza-title">Pizza (30cm)</h2>
+          </div>
+        </div>
+
+        <div id="pizzaList" class="pizza-list"></div>
+
+        <div class="salad-banner">
+          <div class="salad-banner-content">
+            <img
+              class="salad-icon"
+              src="./assets/img/salad-icon.png"
+              alt="Salad"
+            />
+            <h2 class="salad-title">Salad</h2>
+          </div>
+        </div>
+
+        <div id="saladList" class="salad-list"></div>
+
+        <div class="basket-wrapper">
+          <div class="basket">
+            <h2>Your Basket</h2>
+
+            <div id="basketContent">
+              <p>
+                Nothing here yet.<br />
+                Go ahead and choose something delicious!
+              </p>
+
+              <img
+                class="basket-icon"
+                src="./assets/icons/basket-icon.svg"
+                alt="Shopping basket"
+              />
+            </div>
+          </div>
         </div>
       </div>
+    </main>
 
-      <p class="restaurant-slogan">
-        The best of Burgers, Pizza, and Greens, all in one great place.
-      </p>
-    </div>
-    <div class="burger-banner">
-      <div class="burger-banner-content">
-        <img
-          class="burger-icon"
-          src="./assets/icons/burger-icon.png"
-          alt="Burger"
-        />
+    <footer class="main-footer">
+      <div class="footer-content">
+        <div class="footer-copyright">
+          <img
+            class="copyright-icon"
+            src="./assets/icons/copyright.svg"
+            alt="Copyright"
+          />
+          <span>2025 BurgerHouse</span>
+        </div>
 
-        <h2 class="burger-title">Burger & Sandwiches</h2>
+        <a href="./imprint.html">Imprint</a>
+        <span>Cookie Preferences</span>
       </div>
-    </div>
-    <div id="burgerList" class="burger-list"></div>
-
-    <div class="pizza-banner">
-    <div class="pizza-banner-content">
-        <img
-            class="pizza-icon"
-            src="./assets/icons/pizza-icon.png"
-            alt="Pizza"
-        />
-        <h2 class="pizza-title">Pizza (30cm)</h2>
-    </div>
-</div>
-
-<div id="pizzaList" class="pizza-list"></div>
-</div>
-  </main>
-
-</body>
+    </footer>
+  </body>
 </html>
