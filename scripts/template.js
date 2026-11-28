@@ -10,7 +10,13 @@ let pizzaImages = [
     "pizzafungi.png"
 ];
 
-function getMealTemplate(meal, image) {
+let saladImages = [
+    "warm-beef-salad.png",
+    "mini-green-salad.png",
+    "seafood-salad.png"
+];
+
+function getMealTemplate(meal, image, index) {
     return `
         <article class="meal-card">
             <img class="meal-image" src="./assets/img/${image}" alt="${meal.name}">
@@ -20,7 +26,7 @@ function getMealTemplate(meal, image) {
             </div>
             <div class="meal-actions">
                 <p>${meal.price.toFixed(2).replace(".", ",")} €</p>
-                <button type="button">Add to basket</button>
+                <button type="button" onclick="addToBasket('${meal.category}', ${index})">Add to basket</button>
             </div>
         </article>`;
 }

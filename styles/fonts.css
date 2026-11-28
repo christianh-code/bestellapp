@@ -1,12 +1,23 @@
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-}
-
-body,
-button {
+@font-face {
     font-family: "Palanquin";
+    src: url("../assets/fonts/Palanquin-Regular.ttf") format("truetype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Palanquin";
+    src: url("../assets/fonts/Palanquin-Medium.ttf") format("truetype");
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "Palanquin";
+    src: url("../assets/fonts/Palanquin-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "Palanquin";
+    src: url("../assets/fonts/Palanquin-Bold.ttf") format("truetype");
+    font-weight: 700;
 }
