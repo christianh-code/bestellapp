@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="./style.css" />
     <link rel="stylesheet" href="./styles/basket.css" />
     <link rel="stylesheet" href="./styles/fonts.css" />
+    <link rel="stylesheet" href="./styles/responsive.css" />
 
     <script src="./scripts/db.js" defer></script>
     <script src="./scripts/template.js" defer></script>
@@ -139,6 +140,65 @@
         <span>Cookie Preferences</span>
       </div>
     </footer>
+
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a class="mobile-nav-item" href="#">
+        <img
+          class="mobile-nav-icon"
+          src="./assets/icons/Home.svg"
+          alt="Home"
+        />
+      </a>
+
+      <span class="mobile-nav-item">
+        <img
+          class="mobile-nav-icon"
+          src="./assets/icons/Profile.svg"
+          alt="Profile"
+        />
+      </span>
+
+      <span class="mobile-nav-item">
+        <img
+          class="mobile-nav-icon"
+          src="./assets/icons/orders.svg"
+          alt="Orders"
+        />
+      </span>
+
+      <button
+        class="mobile-nav-item"
+        type="button"
+        onclick="openMobileBasket()"
+        aria-label="Open basket"
+      >
+        <img
+          class="mobile-nav-icon"
+          src="./assets/icons/basket.svg"
+          alt=""
+        />
+      </button>
+    </nav>
+
+    <dialog
+      id="mobileBasket"
+      class="mobile-basket"
+      aria-labelledby="mobileBasketTitle"
+    >
+      <button
+        class="mobile-basket-close"
+        type="button"
+        onclick="closeMobileBasket()"
+        aria-label="Close basket"
+      >
+        ×
+      </button>
+
+      <h2 id="mobileBasketTitle">Your Basket</h2>
+
+      <div id="mobileBasketContent"></div>
+      <div id="mobileBasketSummary"></div>
+    </dialog>
 
     <dialog
       id="orderConfirmation"

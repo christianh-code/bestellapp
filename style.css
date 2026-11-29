@@ -1,5 +1,3 @@
-
-
 .mainHeader {
     height: 130px;
     background-color: rgba(231, 108, 31, 1);
@@ -29,6 +27,7 @@
 }
 
 
+/* Hero */
 
 .hero {
     width: 100%;
@@ -46,7 +45,7 @@
 }
 
 
-
+/* Restaurant */
 
 .restaurant-info {
     display: flex;
@@ -119,7 +118,7 @@
 }
 
 
-
+/* Kategorie-Banner */
 
 .burger-banner,
 .pizza-banner,
@@ -142,11 +141,7 @@
 }
 
 .burger-icon,
-.pizza-icon {
-    width: 90px;
-    height: 90px;
-}
-
+.pizza-icon,
 .salad-icon {
     width: 90px;
     height: 90px;
@@ -163,6 +158,7 @@
 }
 
 
+/* Gerichtelisten */
 
 .burger-list,
 .pizza-list,
@@ -174,6 +170,9 @@
     margin: 20px auto 0;
     padding: 0 30px;
 }
+
+
+/* Gerichtskarten */
 
 .meal-card {
     display: flex;
@@ -245,6 +244,7 @@
 }
 
 
+/* Footer */
 
 .main-footer {
     width: 100%;

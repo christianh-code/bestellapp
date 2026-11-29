@@ -103,5 +103,5 @@ function getBasketSummaryTemplate(subtotal) {
         <button class="basket-buy-button" type="button" onclick="placeOrder()">
             Buy now (${total.toFixed(2).replace(".", ",")}€)
         </button>`;
-        
+
 }

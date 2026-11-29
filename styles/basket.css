@@ -12,7 +12,8 @@
     top: 60px;
     bottom: 0;
     right: max(30px, calc((100% - 1440px) / 2 + 30px));
-    width: 330px;
+    width: 435px;
+    height: 794px;
 }
 
 .basket {

@@ -6,7 +6,6 @@ function init() {
     renderPizzas();
     renderSalads();
     renderBasket();
-    
 }
 
 function renderBurgers() {
@@ -36,9 +35,6 @@ function renderSalads() {
     }
 }
 
-
-init();
-
 function increaseMealAmount(meal) {
     meal.amount++;
     localStorage.setItem(`basket-${meal.category}-${meal.name}`, meal.amount);
@@ -67,33 +63,6 @@ function addToBasket(category, index) {
     if (category === "salad") {
         increaseMealAmount(salads[index]);
         renderSalads();
-    }
-}
-
-function renderBasket() {
-    let basketContent = document.getElementById("basketContent");
-    basketContent.innerHTML = "";
-
-    renderBasketCategory(burgers, basketContent);
-    renderBasketCategory(pizzas, basketContent);
-    renderBasketCategory(salads, basketContent);
-
-    if (basketContent.innerHTML === "") {
-        basketContent.innerHTML = getEmptyBasketTemplate();
-    }
-        if (basketContent.innerHTML === "") {
-        basketContent.innerHTML = getEmptyBasketTemplate();
-    }
-
-    renderBasketSummary();
-}
-
-
-function renderBasketCategory(meals, basketContent) {
-    for (let i = 0; i < meals.length; i++) {
-        if (meals[i].amount > 0) {
-           basketContent.innerHTML += getBasketMealTemplate(meals[i], i);
-        }
     }
 }
 
@@ -141,6 +110,27 @@ function removeMeal(meal) {
     renderBasket();
 }
 
+function renderBasket() {
+    let basketContent = document.getElementById("basketContent");
+    basketContent.innerHTML = "";
+    renderBasketCategory(burgers, basketContent);
+    renderBasketCategory(pizzas, basketContent);
+    renderBasketCategory(salads, basketContent);
+    if (basketContent.innerHTML === "") {
+        basketContent.innerHTML = getEmptyBasketTemplate();
+    }
+    renderBasketSummary();
+    renderMobileBasket();
+}
+
+function renderBasketCategory(meals, basketContent) {
+    for (let i = 0; i < meals.length; i++) {
+        if (meals[i].amount > 0) {
+            basketContent.innerHTML += getBasketMealTemplate(meals[i], i);
+        }
+    }
+}
+
 function calculateCategorySubtotal(meals) {
     let subtotal = 0;
 
@@ -169,6 +159,29 @@ function renderBasketSummary() {
     }
 }
 
+function renderMobileBasket() {
+    let content = document.getElementById("mobileBasketContent");
+    content.innerHTML = "";
+    renderBasketCategory(burgers, content);
+    renderBasketCategory(pizzas, content);
+    renderBasketCategory(salads, content);
+    if (content.innerHTML === "") {
+        content.innerHTML = getEmptyBasketTemplate();
+    }
+    let summary = document.getElementById("mobileBasketSummary");
+    let subtotal = getBasketSubtotal();
+    summary.innerHTML = subtotal > 0 ? getBasketSummaryTemplate(subtotal) : "";
+}
+
+function openMobileBasket() {
+    renderMobileBasket();
+    document.getElementById("mobileBasket").showModal();
+}
+
+function closeMobileBasket() {
+    document.getElementById("mobileBasket").close();
+}
+
 function clearMealAmounts(meals) {
     for (let i = 0; i < meals.length; i++) {
         meals[i].amount = 0;
@@ -187,6 +200,11 @@ function placeOrder() {
     renderPizzas();
     renderSalads();
     renderBasket();
+    openOrderConfirmation();
+}
+
+function openOrderConfirmation() {
+    closeMobileBasket();
     document.getElementById("orderConfirmation").showModal();
 }
 
@@ -194,3 +212,4 @@ function closeOrderConfirmation() {
     document.getElementById("orderConfirmation").close();
 }
 
+init();

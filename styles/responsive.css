@@ -1,0 +1,231 @@
+.mobile-nav {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 11;
+    width: 100%;
+    height: 60px;
+    background-color: rgba(53, 53, 53, 1);
+    align-items: center;
+    justify-content: space-around;
+}
+
+.mobile-nav-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    padding: 10px;
+    border: none;
+    background-color: transparent;
+}
+
+.mobile-nav-icon {
+    width: 25px;
+    height: 25px;
+}
+
+.mobile-basket {
+    width: 90%;
+    max-width: 435px;
+    max-height: 90vh;
+    padding: 25px 20px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgba(53, 53, 53, 1);
+    color: rgba(253, 234, 220, 1);
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+}
+
+.mobile-basket::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.mobile-basket h2 {
+    margin: 0 0 20px;
+    font-size: 25px;
+    text-align: center;
+}
+
+.mobile-basket p {
+    margin: 0;
+    line-height: 120%;
+}
+
+.mobile-basket-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    color: inherit;
+    font-size: 25px;
+}
+
+#mobileBasketContent {
+    max-height: 45vh;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+}
+
+#mobileBasketSummary {
+    margin-top: 20px;
+}
+
+@media (max-width: 1205px) {
+    body {
+        padding-bottom: 60px;
+    }
+
+    .basket-wrapper {
+        display: none;
+    }
+
+    .mobile-nav {
+        display: flex;
+    }
+}
+
+@media (max-width: 768px) {
+    .mainHeader {
+        height: 70px;
+    }
+
+    .headerContent {
+        padding: 0 15px;
+    }
+
+    .menuIcon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .hero {
+        width: 90%;
+        height: 300px;
+        margin: 15px auto 0;
+        border-radius: 12px;
+        justify-content: center;
+    }
+
+    .restaurant-logo {
+        width: 120px;
+        height: 120px;
+        margin-top: -60px;
+    }
+
+    .restaurant-heading {
+        flex-direction: column-reverse;
+        gap: 10px;
+        margin: 15px 0 10px;
+    }
+
+    .restaurant-name {
+        margin: 0;
+        font-size: 32px;
+    }
+
+    .restaurant-rating {
+        top: 0;
+    }
+
+    .restaurant-slogan {
+        width: 90%;
+        font-size: 16px;
+    }
+
+    .order-section {
+        padding-top: 40px;
+    }
+
+    .burger-banner,
+    .pizza-banner,
+    .salad-banner {
+        margin-top: 40px;
+    }
+
+    .burger-banner-content,
+    .pizza-banner-content,
+    .salad-banner-content {
+        flex-direction: column;
+        justify-content: center;
+        gap: 0;
+        height: 90px;
+        padding: 0 15px;
+    }
+
+    .burger-icon,
+    .pizza-icon,
+    .salad-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .burger-title,
+    .pizza-title,
+    .salad-title {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .burger-list,
+    .pizza-list,
+    .salad-list {
+        margin-top: 15px;
+        padding: 0 15px;
+    }
+
+    .meal-card {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .meal-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .meal-info h3 {
+        font-size: 20px;
+        line-height: 120%;
+    }
+
+    .meal-actions {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .meal-actions p {
+        font-size: 20px;
+    }
+
+    .main-footer {
+        margin-top: 40px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 10px;
+        min-height: auto;
+        padding: 25px 15px;
+    }
+
+    .footer-copyright {
+        order: 1;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-image {
+        width: auto;
+        height: 100%;
+        flex-shrink: 0;
+    }
+}
