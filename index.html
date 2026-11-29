@@ -24,6 +24,7 @@
           src="./assets/icons/logo.svg"
           alt="BestellApp logo"
         />
+
         <img
           class="menuIcon"
           src="./assets/icons/menu.svg"
@@ -57,6 +58,7 @@
               src="./assets/icons/star.svg"
               alt="Star"
             />
+
             <span class="rating-value">4,1</span>
             <span class="rating-count">(317)</span>
           </div>
@@ -75,6 +77,7 @@
               src="./assets/icons/burger-icon.png"
               alt="Burger"
             />
+
             <h2 class="burger-title">Burger &amp; Sandwiches</h2>
           </div>
         </div>
@@ -88,6 +91,7 @@
               src="./assets/icons/pizza-icon.png"
               alt="Pizza"
             />
+
             <h2 class="pizza-title">Pizza (30cm)</h2>
           </div>
         </div>
@@ -98,9 +102,10 @@
           <div class="salad-banner-content">
             <img
               class="salad-icon"
-              src="./assets/img/salad-icon.png"
+              src="./assets/icons/salad-icon.svg"
               alt="Salad"
             />
+
             <h2 class="salad-title">Salad</h2>
           </div>
         </div>
@@ -111,18 +116,8 @@
           <div class="basket">
             <h2>Your Basket</h2>
 
-            <div id="basketContent">
-              <p>
-                Nothing here yet.<br />
-                Go ahead and choose something delicious!
-              </p>
-
-              <img
-                class="basket-icon"
-                src="./assets/icons/basket.svg"
-                alt="Shopping basket"
-              />
-            </div>
+            <div id="basketContent"></div>
+            <div id="basketSummary"></div>
           </div>
         </div>
       </div>
@@ -136,6 +131,7 @@
             src="./assets/icons/copyright.svg"
             alt="Copyright"
           />
+
           <span>2025 BurgerHouse</span>
         </div>
 
@@ -143,5 +139,29 @@
         <span>Cookie Preferences</span>
       </div>
     </footer>
+
+    <dialog
+      id="orderConfirmation"
+      class="order-confirmation"
+      aria-labelledby="orderConfirmationTitle"
+    >
+      <button
+        class="order-confirmation-close"
+        type="button"
+        onclick="closeOrderConfirmation()"
+        aria-label="Close confirmation"
+      >
+        ×
+      </button>
+
+      <img
+        class="order-confirmation-icon"
+        src="./assets/icons/delivery.svg"
+        alt="Delivery truck"
+      />
+
+      <h2 id="orderConfirmationTitle">Order confirmed!</h2>
+      <p>Your food is on the way!</p>
+    </dialog>
   </body>
 </html>

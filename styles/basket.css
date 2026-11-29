@@ -18,7 +18,7 @@
 .basket {
     position: sticky;
     top: 150px;
-    height: 550px;
+    height: 800px;
     padding: 30px;
     border-radius: 30px 0 0 30px;
     background-color: rgba(53, 53, 53, 1);
@@ -41,4 +41,161 @@
     width: 120px;
     height: auto;
     margin-top: 50px;
+}
+
+.basket-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 340px;
+    max-width: 100%;
+    min-height: 130px;
+    margin-bottom: 10px;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: rgba(253, 234, 220, 1);
+    color: rgba(53, 53, 53, 1);
+    text-align: left;
+}
+
+.basket-delete-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.basket-item-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.basket-item h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 120%;
+}
+
+.basket-item-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    gap: 10px;
+}
+
+.basket-item-bottom p {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.basket-quantity {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.basket-item button {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    color: inherit;
+    font: inherit;
+}
+
+.basket-delete-button {
+    display: flex;
+    flex-shrink: 0;
+}
+
+.basket-delete-icon {
+    width: 20px;
+    height: 20px;
+}
+
+#basketContent {
+    height: 410px;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+}
+
+#basketSummary {
+    margin-top: 20px;
+}
+
+.basket-summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.basket-total {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 2px solid white;
+    font-weight: 700;
+}
+
+.basket-buy-button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 30px;
+    background-color: rgba(231, 108, 31, 1);
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 120%;
+}
+
+
+.order-confirmation {
+    position: fixed;
+    width: 90%;
+    max-width: 400px;
+    padding: 40px 30px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgba(53, 53, 53, 1);
+    color: rgba(253, 234, 220, 1);
+    text-align: center;
+}
+
+.order-confirmation::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.order-confirmation-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    color: inherit;
+    font-size: 25px;
+    line-height: 100%;
+}
+
+.order-confirmation-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 20px;
+}
+
+.order-confirmation h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 120%;
+}
+
+.order-confirmation p {
+    margin: 5px 0 0;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 120%;
 }
