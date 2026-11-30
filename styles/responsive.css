@@ -189,7 +189,13 @@
         width: 100%;
         height: auto;
     }
-
+    
+        .meal-image-wrapper {
+        width: 100%;
+        max-width: 315px;
+        height: 86px;
+        align-self: center;
+    }
     .meal-info h3 {
         font-size: 20px;
         line-height: 120%;

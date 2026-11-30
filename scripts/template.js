@@ -19,7 +19,9 @@ let saladImages = [
 function getMealTemplate(meal, image, index) {
     return `
         <article class="meal-card">
-            <img class="meal-image" src="./assets/img/${image}" alt="${meal.name}">
+            <div class="meal-image-wrapper">
+                <img class="meal-image" src="./assets/img/${image}" alt="${meal.name}">
+            </div>
             <div class="meal-info">
                 <h3>${meal.name}</h3>
                 <p>${meal.description}</p>
@@ -103,5 +105,4 @@ function getBasketSummaryTemplate(subtotal) {
         <button class="basket-buy-button" type="button" onclick="placeOrder()">
             Buy now (${total.toFixed(2).replace(".", ",")}€)
         </button>`;
-
 }
