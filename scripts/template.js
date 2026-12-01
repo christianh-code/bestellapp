@@ -33,9 +33,9 @@ function getMealTemplate(meal, image, index) {
         </article>`;
 }
 
-function getMealButtonText(meal) {
+    function getMealButtonText(meal) {
     if (meal.amount > 0) {
-        return "Added 1";
+        return `Added ${meal.amount}`;
     }
 
     return "Add to basket";
@@ -66,16 +66,15 @@ function getBasketMealTemplate(meal, index) {
 }
 
 function getBasketQuantityTemplate(meal, index) {
-    let decreaseButton = getBasketDeleteTemplate(meal, index);
-
-    if (meal.amount > 1) {
-        decreaseButton = `<button type="button" onclick="decreaseFromBasket('${meal.category}', ${index})" aria-label="Decrease quantity">−</button>`;
-    }
-
     return `
-        ${decreaseButton}
+        ${getBasketQuantityButton(meal, index)}
         <span>${meal.amount}</span>
         <button type="button" onclick="addToBasket('${meal.category}', ${index})" aria-label="Increase quantity">+</button>`;
+}
+
+function getBasketDecreaseTemplate(meal, index) {
+    return `
+        <button type="button" onclick="decreaseFromBasket('${meal.category}', ${index})" aria-label="Decrease quantity">−</button>`;
 }
 
 function getBasketDeleteTemplate(meal, index) {

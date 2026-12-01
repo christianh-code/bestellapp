@@ -187,15 +187,20 @@
 
     .meal-image {
         width: 100%;
-        height: auto;
+        height: 100%;
+        object-fit: cover;
+        display: block;
     }
-    
-        .meal-image-wrapper {
+        
+    .meal-image-wrapper {
         width: 100%;
         max-width: 315px;
         height: 86px;
         align-self: center;
+        overflow: hidden;
+        border-radius: 10px;
     }
+    
     .meal-info h3 {
         font-size: 20px;
         line-height: 120%;

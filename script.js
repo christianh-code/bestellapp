@@ -212,4 +212,12 @@ function closeOrderConfirmation() {
     document.getElementById("orderConfirmation").close();
 }
 
+function getBasketQuantityButton(meal, index) {
+    if (meal.amount > 1) {
+        return getBasketDecreaseTemplate(meal, index);
+    }
+
+    return getBasketDeleteTemplate(meal, index);
+}
+
 init();
